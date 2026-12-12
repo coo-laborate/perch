@@ -1,0 +1,13 @@
+PERCH(TM) Pre-Evaluation Referral Collection Hub
+Copyright (c) 2026 Richard Wawrzonkowski. All rights reserved.
+
+This software and its source code, documentation, design and logo are proprietary
+and confidential. No part may be copied, modified, distributed, published,
+sublicensed, sold or used to create other works without the prior written
+permission of Richard Wawrzonkowski, except for use of the published application
+under the PERCH Terms of Use (legal/TERMS.md).
+
+PERCH and the PERCH logo are trademarks of Richard Wawrzonkowski.
+
+Third-party components included in the built application are licensed by their
+owners under their own terms; see THIRD_PARTY_NOTICES.md.
