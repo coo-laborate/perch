@@ -88,7 +88,7 @@ Everything PERCH stores is kept only in the browser storage of the device you us
 A few things are left unencrypted on purpose so the app can work before anyone signs in: staff profile names, roles and on/off status (for the sign-in list; each is signed by an Admin so it cannot be changed unnoticed), each person's Terms acceptance and failed sign-in count, the type and time of each stored record, and display preferences (such as the look and font). None of these hold student information. Do not use a student's name or other identifier as a staff profile name.
 
 ## What PERCH sends
-Nothing. After it loads, PERCH makes no network requests, enforced by its Content Security Policy. It has no accounts on a server, no analytics, no advertising, no tracking and no cookies. The Owner never receives, sees or stores your data and cannot recover it or a lost passcode.
+Nothing. After it loads, PERCH sends nothing anywhere. Its only network requests go back to the site it was loaded from, to check for a newer version of PERCH itself; they carry nothing you entered. Its Content Security Policy blocks every other connection. It has no accounts on a server, no analytics, no advertising, no tracking and no cookies. The Owner never receives, sees or stores your data and cannot recover it or a lost passcode.
 
 ## Hosting
 The web version is served as static files by GitHub Pages (GitHub, Inc.). Like any website host, GitHub may log technical information such as your IP address and browser when the files are downloaded; see GitHub's privacy statement. No student data is ever part of these requests. The offline package runs from your own computer and uses no host.
